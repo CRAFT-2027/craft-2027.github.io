@@ -11,7 +11,7 @@ Contact: organizers-craft@googlegroups.com
 - `index.html`: About, including the title, model animation, and workshop overview.
 - `themes.html`: Topics of interest.
 - `cfp.html`: Call for papers, submission formats, author guidance, and reviewing.
-- `timeline.html`: Important dates, featuring the January 5, 2027 paper submission deadline.
+- `timeline.html`: Important dates, featuring the January 22, 2027 paper submission deadline.
 - `speakers.html`: Speakers TBA.
 - `organizers.html`: Organizer names, affiliations, and portraits.
 - `committee.html`: Program committee and reviewer recruitment signup.
